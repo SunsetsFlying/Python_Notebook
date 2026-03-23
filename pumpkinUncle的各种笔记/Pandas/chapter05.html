@@ -1,0 +1,611 @@
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <!-- Start book gitbook笔记 -->
+<!-- Start book gitbook笔记 -->
+    <head>
+        <!-- head:start -->
+<!-- head:start -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>级联和融合 | gitbook笔记</title>
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 2.6.7">
+        <meta name="author" content="姜伟">
+        
+        <meta name="HandheldFriendly" content="true"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../gitbook/images/apple-touch-icon-precomposed-152.png">
+        <link rel="shortcut icon" href="../gitbook/images/favicon.ico" type="image/x-icon">
+        
+    <link rel="stylesheet" href="../gitbook/style.css">
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-prism/prism.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-splitter/splitter.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-katex/katex.min.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-fontsettings/website.css">
+        
+    
+    
+
+        
+    
+    
+    <link rel="next" href="../Pandas/chapter06.html" />
+    
+    
+    <link rel="prev" href="../Pandas/chapter04.html" />
+    
+
+        <!-- head:end -->
+<!-- head:end -->
+    </head>
+    <body>
+        <!-- body:start -->
+<!-- body:start -->
+        
+    <div class="book"
+        data-level="4.5"
+        data-chapter-title="级联和融合"
+        data-filepath="Pandas/chapter05.md"
+        data-basepath=".."
+        data-revision="Thu Sep 17 2020 11:37:21 GMT+0800 (中国标准时间)"
+        data-innerlanguage="">
+    
+
+<div class="book-summary">
+    <nav role="navigation">
+        <ul class="summary">
+            
+            
+            
+            
+
+            
+
+            
+    
+        <li class="chapter " data-level="0" data-path="index.html">
+            
+                
+                    <a href="../index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                        学习目标
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="1" data-path="Jupyter.html">
+            
+                
+                    <a href="../Jupyter.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>1.</b>
+                        
+                        Jupyter的使用
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2" data-path="NumPy/index.html">
+            
+                
+                    <a href="../NumPy/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.</b>
+                        
+                        NumPy的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1" data-path="NumPy/chapter01.html">
+            
+                
+                    <a href="../NumPy/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.1.</b>
+                        
+                        Numpy里的数据类型
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="NumPy/chapter02.html">
+            
+                
+                    <a href="../NumPy/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.2.</b>
+                        
+                        创建ndarray
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.3" data-path="NumPy/chapter03.html">
+            
+                
+                    <a href="../NumPy/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.3.</b>
+                        
+                        数组的基本运算
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4" data-path="NumPy/chapter04.html">
+            
+                
+                    <a href="../NumPy/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.4.</b>
+                        
+                        数组的索引切片和遍历
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.5" data-path="NumPy/chapter05.html">
+            
+                
+                    <a href="../NumPy/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.5.</b>
+                        
+                        案例:切片编辑图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.6" data-path="NumPy/chapter06.html">
+            
+                
+                    <a href="../NumPy/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.6.</b>
+                        
+                        NumPy广播
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.7" data-path="NumPy/chapter07.html">
+            
+                
+                    <a href="../NumPy/chapter07.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.7.</b>
+                        
+                        NumPy级联和分割
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.8" data-path="NumPy/chapter08.html">
+            
+                
+                    <a href="../NumPy/chapter08.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.8.</b>
+                        
+                        NumPy常见函数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.9" data-path="NumPy/chapter09.html">
+            
+                
+                    <a href="../NumPy/chapter09.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.9.</b>
+                        
+                        线性代数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.10" data-path="NumPy/chapter10.html">
+            
+                
+                    <a href="../NumPy/chapter10.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.10.</b>
+                        
+                        IO操作
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="3" data-path="OpenCV/index.html">
+            
+                
+                    <a href="../OpenCV/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.</b>
+                        
+                        OpenCV的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.1" data-path="OpenCV/chapter01.html">
+            
+                
+                    <a href="../OpenCV/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.1.</b>
+                        
+                        处理图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" data-path="OpenCV/chapter02.html">
+            
+                
+                    <a href="../OpenCV/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.2.</b>
+                        
+                        画图
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" data-path="OpenCV/chapter03.html">
+            
+                
+                    <a href="../OpenCV/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.3.</b>
+                        
+                        人脸识别
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.4" data-path="OpenCV/chapter04.html">
+            
+                
+                    <a href="../OpenCV/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.4.</b>
+                        
+                        人脸捕捉
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.5" data-path="OpenCV/chapter05.html">
+            
+                
+                    <a href="../OpenCV/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.5.</b>
+                        
+                        处理验证码
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4" data-path="Pandas/index.html">
+            
+                
+                    <a href="../Pandas/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.</b>
+                        
+                        Pandas的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.1" data-path="Pandas/chapter01.html">
+            
+                
+                    <a href="../Pandas/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.1.</b>
+                        
+                        常见数据结构
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" data-path="Pandas/chapter02.html">
+            
+                
+                    <a href="../Pandas/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.2.</b>
+                        
+                        常见属性和方法
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="Pandas/chapter03.html">
+            
+                
+                    <a href="../Pandas/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.3.</b>
+                        
+                        数据处理
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" data-path="Pandas/chapter04.html">
+            
+                
+                    <a href="../Pandas/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.4.</b>
+                        
+                        多层索引
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter active" data-level="4.5" data-path="Pandas/chapter05.html">
+            
+                
+                    <a href="../Pandas/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.5.</b>
+                        
+                        级联和融合
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="Pandas/chapter06.html">
+            
+                
+                    <a href="../Pandas/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.6.</b>
+                        
+                        Pandas操作数据
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+
+            
+            <li class="divider"></li>
+            <li>
+                <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+                    本书使用 GitBook 发布
+                </a>
+            </li>
+            
+        </ul>
+    </nav>
+</div>
+
+    <div class="book-body">
+        <div class="body-inner">
+            <div class="book-header" role="navigation">
+    <!-- Actions Left -->
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../" >gitbook笔记</a>
+    </h1>
+</div>
+
+            <div class="page-wrapper" tabindex="-1" role="main">
+                <div class="page-inner">
+                
+                
+                    <section class="normal" id="section-">
+                    
+                        <p>Pandas&#x91CC;&#x53EF;&#x4EE5;&#x5BF9;&#x6570;&#x636E;&#x8FDB;&#x884C;&#x7EA7;&#x8054;concat&#x64CD;&#x4F5C;&#xFF0C;&#x8BA9;&#x591A;&#x4E2A;&#x6570;&#x636E;&#x7EC4;&#x5408;&#x6210;&#x4E3A;&#x4E00;&#x4E2A;&#x6570;&#x636E;&#xFF1B;&#x540C;&#x65F6;&#x8FD8;&#x53EF;&#x4EE5;&#x6267;&#x884C;&#x878D;&#x5408;merge&#x64CD;&#x4F5C;&#xFF0C;&#x5B9E;&#x73B0;&#x7C7B;&#x4F3C;&#x4E8E;&#x6570;&#x636E;&#x7684;&#x8054;&#x5408;&#x67E5;&#x8BE2;&#x529F;&#x80FD;&#x3002;</p>
+<h2 id="&#x7EA7;&#x8054;">&#x7EA7;&#x8054;</h2>
+<p>&#x5177;&#x6709;&#x76F8;&#x540C;&#x7ED3;&#x6784;&#x7684;&#x6570;&#x636E;&#x53EF;&#x4EE5;&#x8FDB;&#x884C;&#x7EA7;&#x8054;&#x64CD;&#x4F5C;&#xFF0C;&#x7B49;&#x4EF7;&#x4E8E;&#x5C06;&#x4E24;&#x4E2A;&#x8868;&#x683C;&#x5408;&#x5E76;&#x6210;&#x4E3A;&#x4E00;&#x4E2A;&#x8868;&#x683C;&#x3002;</p>
+<pre><code class="lang-python">df1 <span class="token operator">=</span> DataFrame<span class="token punctuation">(</span><span class="token punctuation">{</span>
+    <span class="token string">&apos;name&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;Jack&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Tony&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Helen&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Tom&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Merry&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;gender&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;female&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;female&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;salary&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token number">10000</span><span class="token punctuation">,</span> <span class="token number">8900</span><span class="token punctuation">,</span> <span class="token number">9500</span><span class="token punctuation">,</span> <span class="token number">12000</span><span class="token punctuation">,</span> <span class="token number">9800</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span><span class="token punctuation">,</span> index<span class="token operator">=</span><span class="token punctuation">[</span><span class="token number">12</span><span class="token punctuation">,</span> <span class="token number">14</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">18</span><span class="token punctuation">,</span> <span class="token number">20</span><span class="token punctuation">]</span><span class="token punctuation">)</span>
+df2 <span class="token operator">=</span> DataFrame<span class="token punctuation">(</span><span class="token punctuation">{</span>
+    <span class="token string">&apos;name&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;Jerry&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Alen&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Tim&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;gender&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;female&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;male&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;salary&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token number">8800</span><span class="token punctuation">,</span> <span class="token number">9000</span><span class="token punctuation">,</span> <span class="token number">9200</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span><span class="token punctuation">,</span> index<span class="token operator">=</span><span class="token punctuation">[</span><span class="token number">15</span><span class="token punctuation">,</span> <span class="token number">9</span><span class="token punctuation">,</span> <span class="token number">8</span><span class="token punctuation">]</span><span class="token punctuation">)</span>
+
+total <span class="token operator">=</span> pd<span class="token punctuation">.</span>concat<span class="token punctuation">(</span><span class="token punctuation">[</span>df1<span class="token punctuation">,</span>df2<span class="token punctuation">]</span><span class="token punctuation">)</span>  <span class="token comment"># concat &#x65B9;&#x6CD5;&#xFF0C;&#x7528;&#x6765;&#x5C06;&#x4E24;&#x4E2A; DataFrame &#x5BF9;&#x8C61;&#x5408;&#x5E76;&#x6210;&#x4E3A;&#x4E00;&#x4E2A;&#xFF0C;&#x5B9E;&#x73B0;&#x6570;&#x636E;&#x62FC;&#x63A5;&#x7684;&#x529F;&#x80FD;</span>
+total<span class="token punctuation">.</span>sort_index<span class="token punctuation">(</span><span class="token punctuation">)</span>  <span class="token comment"># &#x8FD8;&#x53EF;&#x4EE5;&#x6309;&#x7167; index &#x5BF9;&#x751F;&#x6210;&#x7684;&#x65B0;&#x7684; DataFrame &#x91CD;&#x65B0;&#x6392;&#x5E8F;</span>
+</code></pre>
+<h2 id="&#x878D;&#x5408;">&#x878D;&#x5408;</h2>
+<p>&#x4E0D;&#x540C;&#x7ED3;&#x6784;&#xFF0C;&#x4F46;&#x662F;&#x6709;&#x76F8;&#x540C;&#x5B57;&#x6BB5;&#x548C;&#x503C;&#x7684;&#x6570;&#x636E;&#xFF0C;&#x53EF;&#x4EE5;&#x4F7F;&#x7528; &#x878D;&#x5408;(merge)&#x64CD;&#x4F5C;&#xFF0C;&#x7C7B;&#x4F3C;&#x4E8E;MySql&#x91CC;&#x7684;join&#x529F;&#x80FD;&#x3002;</p>
+<pre><code class="lang-python">df1 <span class="token operator">=</span> DataFrame<span class="token punctuation">(</span><span class="token punctuation">{</span>
+    <span class="token string">&apos;id&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token number">12</span><span class="token punctuation">,</span> <span class="token number">14</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">18</span><span class="token punctuation">,</span> <span class="token number">20</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;name&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;Jack&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Tony&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Helen&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Tom&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;Merry&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;gender&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;female&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;male&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;female&apos;</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;salary&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token number">10000</span><span class="token punctuation">,</span> <span class="token number">8900</span><span class="token punctuation">,</span> <span class="token number">9500</span><span class="token punctuation">,</span> <span class="token number">12000</span><span class="token punctuation">,</span> <span class="token number">9800</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span>
+df2 <span class="token operator">=</span> DataFrame<span class="token punctuation">(</span><span class="token punctuation">{</span>
+    <span class="token string">&apos;id&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token number">15</span><span class="token punctuation">,</span> <span class="token number">14</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">20</span><span class="token punctuation">,</span> <span class="token number">18</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token string">&apos;city&apos;</span><span class="token punctuation">:</span> <span class="token punctuation">[</span><span class="token string">&apos;&#x4E0A;&#x6D77;&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;&#x5317;&#x4EAC;&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;&#x91CD;&#x5E86;&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;&#x6DF1;&#x5733;&apos;</span><span class="token punctuation">,</span> <span class="token string">&apos;&#x91CD;&#x5E86;&apos;</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span>
+
+<span class="token comment"># how:&#x8868;&#x793A;join&#x7684;&#x65B9;&#x5F0F;&#xFF0C;&#x6709; left/rignt/inner/outer&#x56DB;&#x79CD;&#x65B9;&#x5F0F;&#x3002;</span>
+<span class="token comment"># on:&#x7528;&#x6765;&#x8868;&#x793A;join&#x65F6;&#x4F9D;&#x636E;&#x54EA;&#x4E2A;&#x5B57;&#x6BB5;</span>
+<span class="token comment"># left_on:&#x5F53;&#x6CA1;&#x6709;&#x76F8;&#x540C;&#x5B57;&#x6BB5;&#x65F6;&#xFF0C;&#x5DE6;&#x4FA7;&#x4F9D;&#x636E;&#x7684;&#x5B57;&#x6BB5;</span>
+<span class="token comment"># right_on:&#x5F53;&#x6CA1;&#x6709;&#x76F8;&#x540C;&#x5B57;&#x6BB5;&#x65F6;&#xFF0C;&#x53F3;&#x4FA7;&#x4F9D;&#x636E;&#x7684;&#x5B57;&#x6BB5;</span>
+<span class="token comment"># left_index / right_index: &#x5F53;&#x6CA1;&#x6709;&#x5171;&#x540C;&#x5B57;&#x6BB5;&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;&#x6309;&#x7167;&#x8868;&#x683C;&#x7684;&#x884C;&#x7D22;&#x5F15;&#x8FDB;&#x884C;&#x878D;&#x5408;</span>
+<span class="token comment"># suffixes:&#x5F53;&#x4E24;&#x4FA7;&#x6709;&#x540C;&#x6837;&#x7684;&#x5B57;&#x6BB5;&#xFF0C;&#x4F46;&#x662F;&#x503C;&#x6709;&#x4E0D;&#x76F8;&#x540C;&#x65F6;&#x7684;&#x540E;&#x7F00;&#x540D;&#xFF0C;&#x9ED8;&#x8BA4;&#x662F;(&quot;_x&quot;,&quot;_y&quot;)</span>
+<span class="token comment"># sort:&#x7528;&#x6765;&#x8868;&#x793A;&#x662F;&#x5426;&#x6392;&#x5E8F;&#xFF0C;&#x9ED8;&#x8BA4;&#x503C;&#x662F;False,&#x8868;&#x793A;&#x4E0D;&#x6392;&#x5E8F;</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>pd<span class="token punctuation">.</span>merge<span class="token punctuation">(</span>df1<span class="token punctuation">,</span> df2<span class="token punctuation">,</span> on<span class="token operator">=</span><span class="token string">&apos;id&apos;</span><span class="token punctuation">,</span> how<span class="token operator">=</span><span class="token string">&apos;inner&apos;</span><span class="token punctuation">,</span> sort<span class="token operator">=</span><span class="token boolean">True</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+</code></pre>
+
+                    
+                    </section>
+                
+                
+                </div>
+            </div>
+        </div>
+
+        
+        <a href="../Pandas/chapter04.html" class="navigation navigation-prev " aria-label="Previous page: 多层索引"><i class="fa fa-angle-left"></i></a>
+        
+        
+        <a href="../Pandas/chapter06.html" class="navigation navigation-next " aria-label="Next page: Pandas操作数据"><i class="fa fa-angle-right"></i></a>
+        
+    </div>
+</div>
+
+        
+<script src="../gitbook/app.js"></script>
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-splitter/splitter.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-copy-code-button/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-fontsettings/buttons.js"></script>
+    
+
+<script>
+require(["gitbook"], function(gitbook) {
+    var config = {"prism":{},"splitter":{},"copy-code-button":{},"toggle-chapters":{},"katex":{},"fontsettings":{"theme":"white","family":"sans","size":2}};
+    gitbook.start(config);
+});
+</script>
+
+        <!-- body:end -->
+<!-- body:end -->
+    </body>
+    <!-- End of book gitbook笔记 -->
+<!-- End of book gitbook笔记 -->
+</html>

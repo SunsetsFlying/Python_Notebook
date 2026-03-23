@@ -1,0 +1,649 @@
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <!-- Start book gitbook笔记 -->
+<!-- Start book gitbook笔记 -->
+    <head>
+        <!-- head:start -->
+<!-- head:start -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>处理验证码 | gitbook笔记</title>
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 2.6.7">
+        <meta name="author" content="姜伟">
+        
+        <meta name="HandheldFriendly" content="true"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../gitbook/images/apple-touch-icon-precomposed-152.png">
+        <link rel="shortcut icon" href="../gitbook/images/favicon.ico" type="image/x-icon">
+        
+    <link rel="stylesheet" href="../gitbook/style.css">
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-prism/prism.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-splitter/splitter.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-katex/katex.min.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-fontsettings/website.css">
+        
+    
+    
+
+        
+    
+    
+    <link rel="next" href="../Pandas/index.html" />
+    
+    
+    <link rel="prev" href="../OpenCV/chapter04.html" />
+    
+
+        <!-- head:end -->
+<!-- head:end -->
+    </head>
+    <body>
+        <!-- body:start -->
+<!-- body:start -->
+        
+    <div class="book"
+        data-level="3.5"
+        data-chapter-title="处理验证码"
+        data-filepath="OpenCV/chapter05.md"
+        data-basepath=".."
+        data-revision="Thu Sep 17 2020 11:37:21 GMT+0800 (中国标准时间)"
+        data-innerlanguage="">
+    
+
+<div class="book-summary">
+    <nav role="navigation">
+        <ul class="summary">
+            
+            
+            
+            
+
+            
+
+            
+    
+        <li class="chapter " data-level="0" data-path="index.html">
+            
+                
+                    <a href="../index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                        学习目标
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="1" data-path="Jupyter.html">
+            
+                
+                    <a href="../Jupyter.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>1.</b>
+                        
+                        Jupyter的使用
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2" data-path="NumPy/index.html">
+            
+                
+                    <a href="../NumPy/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.</b>
+                        
+                        NumPy的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1" data-path="NumPy/chapter01.html">
+            
+                
+                    <a href="../NumPy/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.1.</b>
+                        
+                        Numpy里的数据类型
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="NumPy/chapter02.html">
+            
+                
+                    <a href="../NumPy/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.2.</b>
+                        
+                        创建ndarray
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.3" data-path="NumPy/chapter03.html">
+            
+                
+                    <a href="../NumPy/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.3.</b>
+                        
+                        数组的基本运算
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4" data-path="NumPy/chapter04.html">
+            
+                
+                    <a href="../NumPy/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.4.</b>
+                        
+                        数组的索引切片和遍历
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.5" data-path="NumPy/chapter05.html">
+            
+                
+                    <a href="../NumPy/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.5.</b>
+                        
+                        案例:切片编辑图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.6" data-path="NumPy/chapter06.html">
+            
+                
+                    <a href="../NumPy/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.6.</b>
+                        
+                        NumPy广播
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.7" data-path="NumPy/chapter07.html">
+            
+                
+                    <a href="../NumPy/chapter07.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.7.</b>
+                        
+                        NumPy级联和分割
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.8" data-path="NumPy/chapter08.html">
+            
+                
+                    <a href="../NumPy/chapter08.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.8.</b>
+                        
+                        NumPy常见函数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.9" data-path="NumPy/chapter09.html">
+            
+                
+                    <a href="../NumPy/chapter09.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.9.</b>
+                        
+                        线性代数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.10" data-path="NumPy/chapter10.html">
+            
+                
+                    <a href="../NumPy/chapter10.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.10.</b>
+                        
+                        IO操作
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="3" data-path="OpenCV/index.html">
+            
+                
+                    <a href="../OpenCV/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.</b>
+                        
+                        OpenCV的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.1" data-path="OpenCV/chapter01.html">
+            
+                
+                    <a href="../OpenCV/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.1.</b>
+                        
+                        处理图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" data-path="OpenCV/chapter02.html">
+            
+                
+                    <a href="../OpenCV/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.2.</b>
+                        
+                        画图
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" data-path="OpenCV/chapter03.html">
+            
+                
+                    <a href="../OpenCV/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.3.</b>
+                        
+                        人脸识别
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.4" data-path="OpenCV/chapter04.html">
+            
+                
+                    <a href="../OpenCV/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.4.</b>
+                        
+                        人脸捕捉
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter active" data-level="3.5" data-path="OpenCV/chapter05.html">
+            
+                
+                    <a href="../OpenCV/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.5.</b>
+                        
+                        处理验证码
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="4" data-path="Pandas/index.html">
+            
+                
+                    <a href="../Pandas/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.</b>
+                        
+                        Pandas的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.1" data-path="Pandas/chapter01.html">
+            
+                
+                    <a href="../Pandas/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.1.</b>
+                        
+                        常见数据结构
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" data-path="Pandas/chapter02.html">
+            
+                
+                    <a href="../Pandas/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.2.</b>
+                        
+                        常见属性和方法
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="Pandas/chapter03.html">
+            
+                
+                    <a href="../Pandas/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.3.</b>
+                        
+                        数据处理
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" data-path="Pandas/chapter04.html">
+            
+                
+                    <a href="../Pandas/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.4.</b>
+                        
+                        多层索引
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5" data-path="Pandas/chapter05.html">
+            
+                
+                    <a href="../Pandas/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.5.</b>
+                        
+                        级联和融合
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="Pandas/chapter06.html">
+            
+                
+                    <a href="../Pandas/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.6.</b>
+                        
+                        Pandas操作数据
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+
+            
+            <li class="divider"></li>
+            <li>
+                <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+                    本书使用 GitBook 发布
+                </a>
+            </li>
+            
+        </ul>
+    </nav>
+</div>
+
+    <div class="book-body">
+        <div class="body-inner">
+            <div class="book-header" role="navigation">
+    <!-- Actions Left -->
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../" >gitbook笔记</a>
+    </h1>
+</div>
+
+            <div class="page-wrapper" tabindex="-1" role="main">
+                <div class="page-inner">
+                
+                
+                    <section class="normal" id="section-">
+                    
+                        <h2 id="&#x5904;&#x7406;&#x9A8C;&#x8BC1;&#x7801;">&#x5904;&#x7406;&#x9A8C;&#x8BC1;&#x7801;</h2>
+<p><img src="../imgs/capcha.jpg" alt="">       <img src="../imgs/x.png" alt="">    <img src="../imgs/y.png" alt=""></p>
+<p>&#x5904;&#x7406;&#x9A8C;&#x8BC1;&#x7801;&#x4E3B;&#x8981;&#x5206;&#x4E3A;&#x4E00;&#x4E0B;&#x51E0;&#x4E2A;&#x6B65;&#x9AA4;:</p>
+<ol>
+<li>&#x7070;&#x5EA6;&#x5316;&#x5904;&#x7406;&#x56FE;&#x7247;&#xFF0C;&#x8BA9;&#x56FE;&#x7247;&#x53EA;&#x5269;&#x4E0B;&#x4E00;&#x4E2A;&#x901A;&#x9053;&#x3002;</li>
+<li>&#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;&#xFF0C;&#x8BA9;&#x56FE;&#x7247;&#x53D8;&#x6210;&#x53EA;&#x6709;&#x4E24;&#x4E2A;&#x503C;&#xFF0C;0&#x548C;255(&#x9ED1;&#x767D;&#x8272;)&#x3002;</li>
+<li>&#x4F7F;&#x7528;&#x516B;&#x90BB;&#x57DF;&#x7B97;&#x6CD5;&#x6216;&#x8005;&#x5F62;&#x6001;&#x5B66;&#x8FD0;&#x7B97;&#x53BB;&#x566A;&#x3002;</li>
+</ol>
+<h3 id="&#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;">&#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;</h3>
+<p>&#x5982;&#x679C;&#x6211;&#x4EEC;&#x60F3;&#x8BA9;&#x56FE;&#x7247;&#x91CC;&#x7684;&#x6570;&#x636E;&#x66F4;&#x52A0;&#x7684;&#x7B80;&#x5355;&#xFF0C;&#x4F8B;&#x5982;&#xFF0C;&#x53EA;&#x60F3;&#x53D8;&#x6210;0&#x6216;&#x8005;255(&#x5373;&#x5168;&#x9ED1;&#x6216;&#x8005;&#x5168;&#x767D;)&#x65F6;&#xFF0C;&#x53EF;&#x4EE5;&#x8003;&#x8651;&#x8C03;&#x7528;OpenCV&#x91CC;&#x7684;threshold&#x65B9;&#x6CD5;&#x6765;&#x5BF9;&#x56FE;&#x7247;&#x91CC;&#x7684;RGB&#x8FDB;&#x884C;&#x5904;&#x7406;&#x3002;</p>
+<pre><code class="lang-python">x <span class="token operator">=</span> np<span class="token punctuation">.</span>random<span class="token punctuation">.</span>randint<span class="token punctuation">(</span><span class="token number">100</span><span class="token punctuation">,</span> <span class="token number">255</span><span class="token punctuation">,</span> size<span class="token operator">=</span><span class="token punctuation">(</span><span class="token number">5</span><span class="token punctuation">,</span> <span class="token number">8</span><span class="token punctuation">,</span> <span class="token number">3</span><span class="token punctuation">)</span><span class="token punctuation">,</span> dtype<span class="token operator">=</span>np<span class="token punctuation">.</span>uint8<span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>x<span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span><span class="token string">&apos;-&apos;</span> <span class="token operator">*</span> <span class="token number">100</span><span class="token punctuation">)</span>
+
+<span class="token triple-quoted-string string">&quot;&quot;&quot;
+threshold &#x7528;&#x6765;&#x5BF9;&#x6570;&#x7EC4;&#x91CC;&#x7684;&#x6570;&#x636E;&#x8FDB;&#x884C;&#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;
+threshold(src, thresh, maxval, type, dst=None)
+src: &#x9700;&#x8981;&#x5904;&#x7406;&#x7684;&#x6570;&#x7EC4;
+thresh: &#x6700;&#x4F4E;&#x9608;&#x503C;
+maxval: &#x6700;&#x5927;&#x9608;&#x503C;
+type: &#x7528;&#x6765;&#x89C4;&#x5B9A;&#x5904;&#x7406;&#x7684;&#x5F62;&#x5F0F;,&#x5E38;&#x89C1;&#x53D6;&#x503C;&#x5982;&#x4E0B;&#xFF1A;
+    cv.THRESH_BINARY: &#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;&#xFF0C;&#x5982;&#x679C;&#x503C;&#x5C0F;&#x4E8E; thresh,&#x503C;&#x4E3A;0&#xFF1B;&#x5982;&#x679C;&#x503C;&#x5927;&#x4E8E; thresh,&#x503C;&#x4E3A;maxval
+    cv.THRESH_BINARY_INV: &#x548C; cv.THRESH_BINARY &#x7C7B;&#x4F3C;&#xFF0C;&#x53EA;&#x662F;&#x5224;&#x65AD;&#x6761;&#x4EF6;&#x76F8;&#x53CD;&#x3002;
+    cv.THRESH_TOZERO: &#x5982;&#x679C;&#x503C;&#x5C0F;&#x4E8E; thresh,&#x503C;&#x4E3A;0&#xFF1B;&#x5982;&#x679C;&#x503C;&#x5927;&#x4E8E; thresh,&#x503C;&#x4E0D;&#x53D8;
+    cv.THRESH_TOZERO_INV: &#x548C; THRESH_TOZERO &#x7C7B;&#x4F3C;&#xFF0C;&#x53EA;&#x662F;&#x5224;&#x65AD;&#x6761;&#x4EF6;&#x76F8;&#x53CD;&#x3002;
+&quot;&quot;&quot;</span>
+y <span class="token operator">=</span> cv<span class="token punctuation">.</span>threshold<span class="token punctuation">(</span>x<span class="token punctuation">,</span> <span class="token number">200</span><span class="token punctuation">,</span> <span class="token number">255</span><span class="token punctuation">,</span> cv<span class="token punctuation">.</span>THRESH_BINARY<span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>y<span class="token punctuation">)</span>
+</code></pre>
+<h3 id="&#x516B;&#x90BB;&#x57DF;&#x5904;&#x7406;&#x9A8C;&#x8BC1;&#x7801;">&#x516B;&#x90BB;&#x57DF;&#x5904;&#x7406;&#x9A8C;&#x8BC1;&#x7801;</h3>
+<pre><code class="lang-python"><span class="token keyword">import</span> cv2 <span class="token keyword">as</span> cv<span class="token punctuation">,</span> numpy <span class="token keyword">as</span> np
+
+<span class="token keyword">def</span> <span class="token function">remove_noise</span><span class="token punctuation">(</span>img<span class="token punctuation">,</span> key<span class="token operator">=</span><span class="token number">4</span><span class="token punctuation">)</span><span class="token punctuation">:</span>
+    h<span class="token punctuation">,</span> w <span class="token operator">=</span> img<span class="token punctuation">.</span>shape
+    <span class="token keyword">print</span><span class="token punctuation">(</span>h<span class="token punctuation">,</span> w<span class="token punctuation">)</span>
+    <span class="token keyword">for</span> x <span class="token keyword">in</span> <span class="token builtin">range</span><span class="token punctuation">(</span>w<span class="token punctuation">)</span><span class="token punctuation">:</span>
+        <span class="token keyword">for</span> y <span class="token keyword">in</span> <span class="token builtin">range</span><span class="token punctuation">(</span>h<span class="token punctuation">)</span><span class="token punctuation">:</span>
+            <span class="token keyword">if</span> x <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">or</span> x <span class="token operator">==</span> w <span class="token operator">-</span> <span class="token number">1</span> <span class="token keyword">or</span> y <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">or</span> y <span class="token operator">==</span> h <span class="token operator">-</span> <span class="token number">1</span><span class="token punctuation">:</span>
+                img<span class="token punctuation">[</span>y<span class="token punctuation">,</span> x<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token number">255</span>
+            <span class="token keyword">else</span><span class="token punctuation">:</span>
+                neighbor_count <span class="token operator">=</span> <span class="token number">0</span>
+                <span class="token keyword">for</span> i <span class="token keyword">in</span> <span class="token punctuation">[</span>x <span class="token operator">-</span> <span class="token number">1</span><span class="token punctuation">,</span> x<span class="token punctuation">,</span> x <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">]</span><span class="token punctuation">:</span>
+                    <span class="token keyword">for</span> j <span class="token keyword">in</span> <span class="token punctuation">[</span>y <span class="token operator">-</span> <span class="token number">1</span><span class="token punctuation">,</span> y<span class="token punctuation">,</span> y <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">]</span><span class="token punctuation">:</span>
+                        <span class="token keyword">if</span> img<span class="token punctuation">[</span>j<span class="token punctuation">,</span> i<span class="token punctuation">]</span> <span class="token operator">&gt;</span> <span class="token number">220</span><span class="token punctuation">:</span>
+                            neighbor_count <span class="token operator">+=</span> <span class="token number">1</span>
+                <span class="token keyword">if</span> neighbor_count <span class="token operator">&gt;</span> key<span class="token punctuation">:</span>
+                    img<span class="token punctuation">[</span>y<span class="token punctuation">,</span> x<span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token number">255</span>
+
+<span class="token comment"># &#x7070;&#x5EA6;&#x5316;&#x8BFB;&#x53D6;&#x56FE;&#x7247;</span>
+pic <span class="token operator">=</span> cv<span class="token punctuation">.</span>imread<span class="token punctuation">(</span><span class="token string">&apos;./capcha.jpg&apos;</span><span class="token punctuation">,</span> cv<span class="token punctuation">.</span>IMREAD_GRAYSCALE<span class="token punctuation">)</span>
+<span class="token comment"># &#x4E8C;&#x503C;&#x5316;&#x5904;&#x7406;&#x56FE;&#x7247;&#xFF0C;&#x628A;&#x56FE;&#x7247;&#x53D8;&#x6210;&#x9ED1;&#x767D;&#x8272;</span>
+thresh<span class="token punctuation">,</span> pic <span class="token operator">=</span> cv<span class="token punctuation">.</span>threshold<span class="token punctuation">(</span>pic<span class="token punctuation">,</span> <span class="token number">200</span><span class="token punctuation">,</span> <span class="token number">255</span><span class="token punctuation">,</span> cv<span class="token punctuation">.</span>THRESH_BINARY<span class="token punctuation">)</span>
+<span class="token comment"># &#x4F7F;&#x7528;&#x516B;&#x90BB;&#x57DF;&#x53BB;&#x9664;&#x566A;&#x58F0;</span>
+remove_noise<span class="token punctuation">(</span>pic<span class="token punctuation">)</span>
+
+cv<span class="token punctuation">.</span>imshow<span class="token punctuation">(</span><span class="token string">&apos;pic&apos;</span><span class="token punctuation">,</span> pic<span class="token punctuation">)</span>
+cv<span class="token punctuation">.</span>waitKey<span class="token punctuation">(</span><span class="token number">0</span><span class="token punctuation">)</span>
+cv<span class="token punctuation">.</span>destroyAllWindows<span class="token punctuation">(</span><span class="token punctuation">)</span>
+</code></pre>
+<h3 id="&#x4FB5;&#x8680;&#x81A8;&#x80C0;&#x5904;&#x7406;&#x56FE;&#x7247;">&#x4FB5;&#x8680;&#x81A8;&#x80C0;&#x5904;&#x7406;&#x56FE;&#x7247;</h3>
+<pre><code class="lang-python"><span class="token keyword">import</span> cv2 <span class="token keyword">as</span> cv<span class="token punctuation">,</span> numpy <span class="token keyword">as</span> np
+
+pic <span class="token operator">=</span> cv<span class="token punctuation">.</span>imread<span class="token punctuation">(</span><span class="token string">&apos;./capcha.jpg&apos;</span><span class="token punctuation">,</span> cv<span class="token punctuation">.</span>IMREAD_GRAYSCALE<span class="token punctuation">)</span>
+thresh<span class="token punctuation">,</span> pic <span class="token operator">=</span> cv<span class="token punctuation">.</span>threshold<span class="token punctuation">(</span>pic<span class="token punctuation">,</span> <span class="token number">200</span><span class="token punctuation">,</span> <span class="token number">255</span><span class="token punctuation">,</span> cv<span class="token punctuation">.</span>THRESH_BINARY<span class="token punctuation">)</span>
+kernel <span class="token operator">=</span> np<span class="token punctuation">.</span>ones<span class="token punctuation">(</span>shape<span class="token operator">=</span><span class="token punctuation">(</span><span class="token number">3</span><span class="token punctuation">,</span> <span class="token number">3</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+
+<span class="token comment"># &#x5BF9;&#x56FE;&#x7247;&#x8FDB;&#x884C;&#x81A8;&#x80C0;&#x548C;&#x4FB5;&#x8680;&#xFF0C;&#x56E0;&#x4E3A;&#x73B0;&#x5728;&#x7684;&#x56FE;&#x7247;&#x662F;&#x767D;&#x5E95;&#x9ED1;&#x5B57;&#xFF0C;&#x6240;&#x4EE5;&#x9700;&#x8981;&#x5148;&#x81A8;&#x80C0;&#xFF0C;&#x518D;&#x4FB5;&#x8680;&#x3002;</span>
+<span class="token comment"># dilate = cv.dilate(pic, kernel, iterations=1)</span>
+<span class="token comment"># erode = cv.erode(dilate, kernel, iterations=1)</span>
+<span class="token comment"># cv.imshow(&apos;pic&apos;, erode)</span>
+
+<span class="token comment"># &#x4E5F;&#x53EF;&#x4EE5;&#x76F4;&#x63A5;&#x8C03;&#x7528;&#x5F62;&#x6001;&#x5B66;&#x7684;&#x95ED;&#x8FD0;&#x7B97;&#x3002;&#x95ED;&#x8FD0;&#x7B97;&#x5C31;&#x662F;&#x5148;&#x81A8;&#x80C0;&#x5728;&#x4FB5;&#x8680;&#xFF0C;&#x5F00;&#x8FD0;&#x7B97;&#x65F6;&#x5148;&#x4FB5;&#x8680;&#x518D;&#x81A8;&#x80C0;</span>
+pic <span class="token operator">=</span> cv<span class="token punctuation">.</span>morphologyEx<span class="token punctuation">(</span>pic<span class="token punctuation">,</span> cv<span class="token punctuation">.</span>MORPH_CLOSE<span class="token punctuation">,</span> kernel<span class="token punctuation">)</span>
+cv<span class="token punctuation">.</span>imshow<span class="token punctuation">(</span><span class="token string">&apos;pic&apos;</span><span class="token punctuation">,</span> pic<span class="token punctuation">)</span>
+cv<span class="token punctuation">.</span>waitKey<span class="token punctuation">(</span><span class="token number">0</span><span class="token punctuation">)</span>
+cv<span class="token punctuation">.</span>destroyAllWindows<span class="token punctuation">(</span><span class="token punctuation">)</span>
+</code></pre>
+
+                    
+                    </section>
+                
+                
+                </div>
+            </div>
+        </div>
+
+        
+        <a href="../OpenCV/chapter04.html" class="navigation navigation-prev " aria-label="Previous page: 人脸捕捉"><i class="fa fa-angle-left"></i></a>
+        
+        
+        <a href="../Pandas/index.html" class="navigation navigation-next " aria-label="Next page: Pandas的使用"><i class="fa fa-angle-right"></i></a>
+        
+    </div>
+</div>
+
+        
+<script src="../gitbook/app.js"></script>
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-splitter/splitter.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-copy-code-button/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-fontsettings/buttons.js"></script>
+    
+
+<script>
+require(["gitbook"], function(gitbook) {
+    var config = {"prism":{},"splitter":{},"copy-code-button":{},"toggle-chapters":{},"katex":{},"fontsettings":{"theme":"white","family":"sans","size":2}};
+    gitbook.start(config);
+});
+</script>
+
+        <!-- body:end -->
+<!-- body:end -->
+    </body>
+    <!-- End of book gitbook笔记 -->
+<!-- End of book gitbook笔记 -->
+</html>

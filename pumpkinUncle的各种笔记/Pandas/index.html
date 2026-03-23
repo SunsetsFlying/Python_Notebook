@@ -1,0 +1,583 @@
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <!-- Start book gitbook笔记 -->
+<!-- Start book gitbook笔记 -->
+    <head>
+        <!-- head:start -->
+<!-- head:start -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>Pandas的使用 | gitbook笔记</title>
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 2.6.7">
+        <meta name="author" content="姜伟">
+        
+        <meta name="HandheldFriendly" content="true"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../gitbook/images/apple-touch-icon-precomposed-152.png">
+        <link rel="shortcut icon" href="../gitbook/images/favicon.ico" type="image/x-icon">
+        
+    <link rel="stylesheet" href="../gitbook/style.css">
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-prism/prism.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-splitter/splitter.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-katex/katex.min.css">
+        
+    
+        
+        <link rel="stylesheet" href="../gitbook/plugins/gitbook-plugin-fontsettings/website.css">
+        
+    
+    
+
+        
+    
+    
+    <link rel="next" href="../Pandas/chapter01.html" />
+    
+    
+    <link rel="prev" href="../OpenCV/chapter05.html" />
+    
+
+        <!-- head:end -->
+<!-- head:end -->
+    </head>
+    <body>
+        <!-- body:start -->
+<!-- body:start -->
+        
+    <div class="book"
+        data-level="4"
+        data-chapter-title="Pandas的使用"
+        data-filepath="Pandas/README.md"
+        data-basepath=".."
+        data-revision="Thu Sep 17 2020 11:37:21 GMT+0800 (中国标准时间)"
+        data-innerlanguage="">
+    
+
+<div class="book-summary">
+    <nav role="navigation">
+        <ul class="summary">
+            
+            
+            
+            
+
+            
+
+            
+    
+        <li class="chapter " data-level="0" data-path="index.html">
+            
+                
+                    <a href="../index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                        学习目标
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="1" data-path="Jupyter.html">
+            
+                
+                    <a href="../Jupyter.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>1.</b>
+                        
+                        Jupyter的使用
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2" data-path="NumPy/index.html">
+            
+                
+                    <a href="../NumPy/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.</b>
+                        
+                        NumPy的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1" data-path="NumPy/chapter01.html">
+            
+                
+                    <a href="../NumPy/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.1.</b>
+                        
+                        Numpy里的数据类型
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.2" data-path="NumPy/chapter02.html">
+            
+                
+                    <a href="../NumPy/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.2.</b>
+                        
+                        创建ndarray
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.3" data-path="NumPy/chapter03.html">
+            
+                
+                    <a href="../NumPy/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.3.</b>
+                        
+                        数组的基本运算
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.4" data-path="NumPy/chapter04.html">
+            
+                
+                    <a href="../NumPy/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.4.</b>
+                        
+                        数组的索引切片和遍历
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.5" data-path="NumPy/chapter05.html">
+            
+                
+                    <a href="../NumPy/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.5.</b>
+                        
+                        案例:切片编辑图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.6" data-path="NumPy/chapter06.html">
+            
+                
+                    <a href="../NumPy/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.6.</b>
+                        
+                        NumPy广播
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.7" data-path="NumPy/chapter07.html">
+            
+                
+                    <a href="../NumPy/chapter07.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.7.</b>
+                        
+                        NumPy级联和分割
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.8" data-path="NumPy/chapter08.html">
+            
+                
+                    <a href="../NumPy/chapter08.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.8.</b>
+                        
+                        NumPy常见函数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.9" data-path="NumPy/chapter09.html">
+            
+                
+                    <a href="../NumPy/chapter09.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.9.</b>
+                        
+                        线性代数
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="2.10" data-path="NumPy/chapter10.html">
+            
+                
+                    <a href="../NumPy/chapter10.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>2.10.</b>
+                        
+                        IO操作
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="3" data-path="OpenCV/index.html">
+            
+                
+                    <a href="../OpenCV/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.</b>
+                        
+                        OpenCV的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="3.1" data-path="OpenCV/chapter01.html">
+            
+                
+                    <a href="../OpenCV/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.1.</b>
+                        
+                        处理图片
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.2" data-path="OpenCV/chapter02.html">
+            
+                
+                    <a href="../OpenCV/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.2.</b>
+                        
+                        画图
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.3" data-path="OpenCV/chapter03.html">
+            
+                
+                    <a href="../OpenCV/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.3.</b>
+                        
+                        人脸识别
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.4" data-path="OpenCV/chapter04.html">
+            
+                
+                    <a href="../OpenCV/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.4.</b>
+                        
+                        人脸捕捉
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="3.5" data-path="OpenCV/chapter05.html">
+            
+                
+                    <a href="../OpenCV/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>3.5.</b>
+                        
+                        处理验证码
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter active" data-level="4" data-path="Pandas/index.html">
+            
+                
+                    <a href="../Pandas/index.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.</b>
+                        
+                        Pandas的使用
+                    </a>
+            
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="4.1" data-path="Pandas/chapter01.html">
+            
+                
+                    <a href="../Pandas/chapter01.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.1.</b>
+                        
+                        常见数据结构
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.2" data-path="Pandas/chapter02.html">
+            
+                
+                    <a href="../Pandas/chapter02.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.2.</b>
+                        
+                        常见属性和方法
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.3" data-path="Pandas/chapter03.html">
+            
+                
+                    <a href="../Pandas/chapter03.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.3.</b>
+                        
+                        数据处理
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.4" data-path="Pandas/chapter04.html">
+            
+                
+                    <a href="../Pandas/chapter04.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.4.</b>
+                        
+                        多层索引
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.5" data-path="Pandas/chapter05.html">
+            
+                
+                    <a href="../Pandas/chapter05.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.5.</b>
+                        
+                        级联和融合
+                    </a>
+            
+            
+        </li>
+    
+        <li class="chapter " data-level="4.6" data-path="Pandas/chapter06.html">
+            
+                
+                    <a href="../Pandas/chapter06.html">
+                
+                        <i class="fa fa-check"></i>
+                        
+                            <b>4.6.</b>
+                        
+                        Pandas操作数据
+                    </a>
+            
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+
+            
+            <li class="divider"></li>
+            <li>
+                <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+                    本书使用 GitBook 发布
+                </a>
+            </li>
+            
+        </ul>
+    </nav>
+</div>
+
+    <div class="book-body">
+        <div class="body-inner">
+            <div class="book-header" role="navigation">
+    <!-- Actions Left -->
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../" >gitbook笔记</a>
+    </h1>
+</div>
+
+            <div class="page-wrapper" tabindex="-1" role="main">
+                <div class="page-inner">
+                
+                
+                    <section class="normal" id="section-">
+                    
+                        <h2 id="pandas&#x4ECB;&#x7ECD;">Pandas&#x4ECB;&#x7ECD;</h2>
+<p><img src="../imgs/Pandas_logo.png" style="zoom:25%;align:center"></p>
+<p>Pandas&#x5168;&#x79F0;PythonDataAnalysisLib,&#x5B83;&#x662F;Python&#x7684;&#x6838;&#x5FC3;&#x6570;&#x636E;&#x5206;&#x6790;&#x652F;&#x6301;&#x5E93;&#xFF0C;&#x63D0;&#x4F9B;&#x4E86;&#x5FEB;&#x901F;&#x3001;&#x7075;&#x6D3B;&#x3001;&#x660E;&#x786E;&#x7684;&#x6570;&#x636E;&#x7ED3;&#x6784;&#xFF0C;&#x53EF;&#x4EE5;&#x7B80;&#x5355;&#x76F4;&#x89C2;&#x7684;&#x5904;&#x7406;&#x5173;&#x7CFB;&#xFF0C;&#x6807;&#x8BB0;&#x6570;&#x636E;&#x7C7B;&#x578B;&#x3002;</p>
+<p>Pandas&#x9002;&#x7528;&#x4E8E;&#x5904;&#x7406;&#x4E00;&#x4E0B;&#x7C7B;&#x578B;&#x7684;&#x6570;&#x636E;:</p>
+<ul>
+<li>SQL &#x6216; Excel &#x8868;&#x7C7B;&#x4F3C;&#x7684;&#xFF0C;&#x542B;&#x5F02;&#x6784;&#x5217;&#x7684;&#x8868;&#x683C;&#x6570;&#x636E;;</li>
+<li>&#x6709;&#x5E8F;&#x548C;&#x65E0;&#x5E8F;&#xFF08;&#x975E;&#x56FA;&#x5B9A;&#x9891;&#x7387;&#xFF09;&#x7684;&#x65F6;&#x95F4;&#x5E8F;&#x5217;&#x6570;&#x636E;;</li>
+<li>&#x5E26;&#x884C;&#x5217;&#x6807;&#x7B7E;&#x7684;&#x77E9;&#x9635;&#x6570;&#x636E;&#xFF0C;&#x5305;&#x62EC;&#x540C;&#x6784;&#x6216;&#x5F02;&#x6784;&#x578B;&#x6570;&#x636E;;</li>
+<li>&#x4EFB;&#x610F;&#x5176;&#x5B83;&#x5F62;&#x5F0F;&#x7684;&#x89C2;&#x6D4B;&#x3001;&#x7EDF;&#x8BA1;&#x6570;&#x636E;&#x96C6;, &#x6570;&#x636E;&#x8F6C;&#x5165; Pandas &#x6570;&#x636E;&#x7ED3;&#x6784;&#x65F6;&#x4E0D;&#x5FC5;&#x4E8B;&#x5148;&#x6807;&#x8BB0;&#x3002;</li>
+</ul>
+<p>Pandas &#x7684;&#x4E3B;&#x8981;&#x6570;&#x636E;&#x7ED3;&#x6784;&#x662F; Series&#xFF08;&#x4E00;&#x7EF4;&#x6570;&#x636E;&#xFF09;&#x4E0E; DataFrame&#xFF08;&#x4E8C;&#x7EF4;&#x6570;&#x636E;&#xFF09;&#xFF0C;&#x8FD9;&#x4E24;&#x79CD;&#x6570;&#x636E;&#x7ED3;&#x6784;&#x8DB3;&#x4EE5;&#x5904;&#x7406;&#x91D1;&#x878D;&#x3001;&#x7EDF;&#x8BA1;&#x3001;&#x793E;&#x4F1A;&#x79D1;&#x5B66;&#x3001;&#x5DE5;&#x7A0B;&#x7B49;&#x9886;&#x57DF;&#x91CC;&#x7684;&#x5927;&#x591A;&#x6570;&#x5178;&#x578B;&#x7528;&#x4F8B;&#x3002;Pandas &#x57FA;&#x4E8E; NumPy &#x5F00;&#x53D1;&#xFF0C;&#x53EF;&#x4EE5;&#x4E0E;&#x5176;&#x5B83;&#x7B2C;&#x4E09;&#x65B9;&#x79D1;&#x5B66;&#x8BA1;&#x7B97;&#x652F;&#x6301;&#x5E93;&#x5B8C;&#x7F8E;&#x96C6;&#x6210;&#x3002;</p>
+
+                    
+                    </section>
+                
+                
+                </div>
+            </div>
+        </div>
+
+        
+        <a href="../OpenCV/chapter05.html" class="navigation navigation-prev " aria-label="Previous page: 处理验证码"><i class="fa fa-angle-left"></i></a>
+        
+        
+        <a href="../Pandas/chapter01.html" class="navigation navigation-next " aria-label="Next page: 常见数据结构"><i class="fa fa-angle-right"></i></a>
+        
+    </div>
+</div>
+
+        
+<script src="../gitbook/app.js"></script>
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-splitter/splitter.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-copy-code-button/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-toggle-chapters/toggle.js"></script>
+    
+
+    
+    <script src="../gitbook/plugins/gitbook-plugin-fontsettings/buttons.js"></script>
+    
+
+<script>
+require(["gitbook"], function(gitbook) {
+    var config = {"prism":{},"splitter":{},"copy-code-button":{},"toggle-chapters":{},"katex":{},"fontsettings":{"theme":"white","family":"sans","size":2}};
+    gitbook.start(config);
+});
+</script>
+
+        <!-- body:end -->
+<!-- body:end -->
+    </body>
+    <!-- End of book gitbook笔记 -->
+<!-- End of book gitbook笔记 -->
+</html>
